@@ -13,6 +13,9 @@ date = "2025-09-04"
   <div class="category-title" id="papers">論文</div>
 <!-- Format : Auteur, A. A. (Année). Titre de l’article. Dans Titre des actes de conférence. Association/Organisateur. URL -->
   <div class="category-entry">
+  Takii, K., Bando, T., Uchiyama, Y., &amp; Carlot, C. (2026). Toward an ideal teacher-researcher relationship in learning analytics: Policy Delphi for developing practical research policies. In <i>Proceedings of the 34th International Conference on Computers in Education</i>. Asia-Pacific Society for Computers in Education.
+</div>
+  <div class="category-entry">
   土井国春, 堀田龍也 (2026). 同一自治体内の学校間における児童の生成AIの利用実態と意識に関する調査. <i>日本教育工学会研究報告集, JSET2026-3</i>, 536–543.
   </div>
   <div class="category-entry">
@@ -61,16 +64,19 @@ date = "2025-09-04"
   <div class="category-title" id="presentations">口頭発表等</div>
 <!-- APA : 著者名. (年, 月). 講演タイトル [口頭発表/招待講演]. イベント名, 開催地. -->
   <div class="category-entry">
-    阪東 哲也, 滝井 健介. (2026年8月7日–8月24日). 広がる教育データ活用、深まる子どもの理解［フォーラム］. 第51回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
+  Takii, K., Ito, H., Bando, T., &amp; Ogata, H.（2026年11月30日）．Authentic educational data analysis education using a privacy-preserving educational data sharing platform［ワークショップ口頭発表］．<i>1st Workshop on Trustworthy Educational Data Sharing and Secondary Use: The ReLEAF Data Challenge</i>, 34th International Conference on Computers in Education（ICCE 2026）．
+</div>
+  <div class="category-entry">
+    寺澤孝文, 山本康裕, 平松幸博, 水谷泰朝, 田中義人．（2026年11月26日）．1日5分の見流すだけの学習が全国学テや英検の成績と意欲を有意に上げる ―大量の時系列縦断ビッグデータで教育と研究が根本から変わる―［シンポジウム］．<i>日本教育心理学会総会発表論文集</i>, <i>68</i>, 110．<a href="https://doi.org/10.20587/pamjaep.68.0_110" target="_blank" rel="noopener noreferrer">https://doi.org/10.20587/pamjaep.68.0_110</a>
   </div>
   <div class="category-entry">
-    坂本 有芳, 木村 直子. (2026年8月7日–8月24日). ICT利用時間と子どものウェルビーイング―鳴門市３時点調査が示す「心がけ」の重要性―［フォーラム］. 第51回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
+    田中義人（2026年11月21日）．<i>教育DXの新たな展開と地域・広域連携の在り方</i>［パネルディスカッション・パネリスト］．令和8年度みらい教育セミナー「1日10分のeラーニングが子どもの学力を大きく上げた ―知識習得に人の関与が必須とならない時代の到来―」，大阪教育大学天王寺キャンパスみらい教育共創館，大阪，日本．
   </div>
   <div class="category-entry">
-    土井国春, 堀田龍也. (2026年10月31日). 教員の生成AIを活用したツール開発に関する事例調査―生成AIパイロット校認定校を対象として―. 第52回全日本教育工学研究協議会全国大会 高知・香美市大会，高知工科大学香美キャンパス，香美，日本.
+    土井国春, 堀田龍也. (2026年10月31日). 教員の生成AIを活用したツール開発に関する事例調査 ―生成AIパイロット校認定校を対象として―. 第52回全日本教育工学研究協議会全国大会 高知・香美市大会，高知工科大学香美キャンパス，香美，日本.
   </div>
   <div class="category-entry">
-    土井国春, 堀田龍也. (2026年10月17日). 同一自治体内の学校間における児童の生成AIの利用実態と意識に関する調査［口頭発表予定］. <i>日本教育工学会研究報告集, JSET2026-3</i>, (pp. 536–543).
+    土井国春, 堀田龍也. (2026年10月17日). 同一自治体内の学校間における児童の生成AIの利用実態と意識に関する調査［口頭発表］. <i>日本教育工学会研究報告集, JSET2026-3</i>, (pp. 536–543).
   </div>
   <div class="category-entry">
     土井国春, 堀田龍也. (2026年9月27日). 小・中学校教職員における生成AIの利用実態と活用意識に関する予備的横断調査［ポスター発表］. <i>日本教育工学会2026年秋季全国大会講演論文集</i> (pp. 653–654). 日本教育工学会2026年秋季全国大会，札幌，日本．
@@ -122,6 +128,12 @@ date = "2025-09-04"
   </div>
   <div class="category-entry">
     梶本佳照, 阪東哲也. (2026年8月30日). 学習ログに基づく児童生徒の学習過程の見取りの充実に向けた基礎的検討. <i>日本教育情報学会第42回年会論文集</i> (pp. 370–371). 日本教育情報学会第42回年会.
+  </div>
+  <div class="category-entry">
+    阪東 哲也, 滝井 健介. (2026年8月7日–8月24日). 広がる教育データ活用、深まる子どもの理解［フォーラム］. 第51回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
+  </div>
+  <div class="category-entry">
+    坂本 有芳, 木村 直子. (2026年8月7日–8月24日). ICT利用時間と子どものウェルビーイング―鳴門市３時点調査が示す「心がけ」の重要性―［フォーラム］. 第51回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
   </div>
   <div class="category-entry">
     土井国春, 堀田龍也. (2026年6月20日). 児童の振り返り記述の形成的評価を支援する分析システムの検討［口頭発表］. <i>日本教育メディア学会研究会論集, 61</i>, (pp. 9–13).
