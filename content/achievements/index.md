@@ -62,7 +62,7 @@ date = "2025-09-04"
 
 <div class="category-box">
   <div class="category-title" id="presentations">口頭発表等</div>
-<!-- APA : 著者名. (年, 月). 講演タイトル [口頭発表/招待講演]. イベント名, 開催地. -->
+<!-- APA : 著者名. (年, 月). 講演タイトル [口頭発表/招待講演/forum]. イベント名, 開催地. -->
   <div class="category-entry">
   Takii, K., Ito, H., Bando, T., &amp; Ogata, H.（2026年11月30日）．Authentic educational data analysis education using a privacy-preserving educational data sharing platform［ワークショップ口頭発表］．<i>1st Workshop on Trustworthy Educational Data Sharing and Secondary Use: The ReLEAF Data Challenge</i>, 34th International Conference on Computers in Education（ICCE 2026）．
 </div>
@@ -176,6 +176,12 @@ date = "2025-09-04"
   </div>
   <div class="category-entry">
     坂本有芳. (2025年8月10日). Effective guidelines on stockpiling for emergencies and storage management: Evidence from the RCT based on the transtheoretical model and stages of change[口頭発表], 22nd Biennial International Asian Regional Association of Home Economics Congress (ARAHE).　Manila, Philippines
+  </div>
+  <div class="category-entry">
+    阪東哲也.(2025年7月30日–8月8日). 「教師のためのAI・DS研究開発センター」のこれからの取組について[フォーラム]. 第50回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
+  </div>
+  <div class="category-entry">
+    石川勝彦.(2025年7月30日–8月8日). 教育データ利活用一歩前 ー 児童のウェルビーイングのための教育データサイエンスを例に ー[フォーラム]. 第50回鳴門教育大学教育・文化フォーラム. 鳴門教育大学.
   </div>
   <div class="category-entry">
     重野亮太 & 坂本有芳. (2025年6月15日). 選択基準の定量化支援に向けた対話型ツールの検討-模擬授業における活用と評価をもとにー[口頭発表], 情報処理学会コンピュータと教育研究会180回研究発表会. 静岡大学浜松キャンパス
@@ -294,12 +300,7 @@ date = "2025-09-04"
     坂本有芳.(2025年8月20日). 消費者教育研修［研修］. 国府支援学校教員研修，国府支援学校.
   <!-- 参加人数：10名 -->
   </div>
-  <div class="category-entry">
-    阪東哲也.(2025年7月30日–8月8日). 「教師のためのAI・DS研究開発センター」のこれからの取組について[フォーラム]. 第50回鳴門教育大学教育・文化フォーラム, 鳴門教育大学.
-  </div>
-  <div class="category-entry">
-    石川勝彦.(2025年7月30日–8月8日). 教育データ利活用一歩前 ー 児童のウェルビーイングのための教育データサイエンスを例に ー[フォーラム]. 第50回鳴門教育大学教育・文化フォーラム. 鳴門教育大学.
-  </div>
+  
   <div class="category-entry">
     阪東哲也, 石川勝彦, 長井映雄.(2025年7月30日). 教育データサイエンス入門 [研修]. 県大学研修, 鳴門教育大学.
   </div>
